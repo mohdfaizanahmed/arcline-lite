@@ -2,6 +2,8 @@
 
 A polished, production-ready **SaaS landing page** built with **Next.js 16, React 19, Tailwind CSS 4 and shadcn/ui**. Light and dark themes, fully responsive, accessible, and easy to rebrand. Free under the MIT license.
 
+[![Mentioned in Awesome shadcn/ui](https://awesome.re/mentioned-badge.svg)](https://github.com/birobirobiro/awesome-shadcn-ui)
+
 ![Arcline Lite in light mode](docs/screenshot-light.png)
 
 <details>
