@@ -4,6 +4,8 @@ A polished, production-ready **SaaS landing page** built with **Next.js 16, Reac
 
 [![Mentioned in Awesome shadcn/ui](https://awesome.re/mentioned-badge.svg)](https://github.com/birobirobiro/awesome-shadcn-ui)
 
+**[Live demo →](https://arcline-lite.vercel.app)**
+
 ![Arcline Lite in light mode](docs/screenshot-light.png)
 
 <details>
@@ -13,7 +15,7 @@ A polished, production-ready **SaaS landing page** built with **Next.js 16, Reac
 
 </details>
 
-> **Want the full template?** [**Arcline Pro**](https://faizancse.gumroad.com/l/arcline) adds 32 more pages: pricing with a comparison table, blog, customer stories, about, contact, 5 auth screens and a 6-screen dashboard. [See the live demo →](https://arcline-omega.vercel.app)
+> **Want the full template?** [**Arcline Pro**](https://faizancse.gumroad.com/l/arcline) adds 32 more pages: pricing with a comparison table, blog, customer stories, about, contact, 5 auth screens and a 6-screen dashboard. [See the Pro demo →](https://arcline-omega.vercel.app)
 
 ## What's included
 
